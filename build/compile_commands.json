@@ -1,14 +1,14 @@
 [
 {
-  "directory": "/home/junior/Desktop/computer-graphics-studies/openGL/build",
-  "command": "/usr/bin/c++  -I/home/junior/Desktop/computer-graphics-studies/openGL/include -g -o CMakeFiles/my_openGL_project.dir/src/main.cpp.o -c /home/junior/Desktop/computer-graphics-studies/openGL/src/main.cpp",
-  "file": "/home/junior/Desktop/computer-graphics-studies/openGL/src/main.cpp",
+  "directory": "/home/junior/Desktop/computer-graphics/openGL-tutorial/build",
+  "command": "/usr/bin/g++  -I/home/junior/Desktop/computer-graphics/openGL-tutorial/include -g -o CMakeFiles/my_openGL_project.dir/src/main.cpp.o -c /home/junior/Desktop/computer-graphics/openGL-tutorial/src/main.cpp",
+  "file": "/home/junior/Desktop/computer-graphics/openGL-tutorial/src/main.cpp",
   "output": "CMakeFiles/my_openGL_project.dir/src/main.cpp.o"
 },
 {
-  "directory": "/home/junior/Desktop/computer-graphics-studies/openGL/build",
-  "command": "/usr/bin/cc  -I/home/junior/Desktop/computer-graphics-studies/openGL/include -g -o CMakeFiles/my_openGL_project.dir/src/glad.c.o -c /home/junior/Desktop/computer-graphics-studies/openGL/src/glad.c",
-  "file": "/home/junior/Desktop/computer-graphics-studies/openGL/src/glad.c",
+  "directory": "/home/junior/Desktop/computer-graphics/openGL-tutorial/build",
+  "command": "/usr/bin/gcc  -I/home/junior/Desktop/computer-graphics/openGL-tutorial/include -g -o CMakeFiles/my_openGL_project.dir/src/glad.c.o -c /home/junior/Desktop/computer-graphics/openGL-tutorial/src/glad.c",
+  "file": "/home/junior/Desktop/computer-graphics/openGL-tutorial/src/glad.c",
   "output": "CMakeFiles/my_openGL_project.dir/src/glad.c.o"
 }
 ]

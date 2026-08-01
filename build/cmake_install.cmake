@@ -1,4 +1,4 @@
-# Install script for directory: /home/junior/Desktop/computer-graphics-studies/openGL
+# Install script for directory: /home/junior/Desktop/computer-graphics/openGL-tutorial
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -50,5 +50,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/junior/Desktop/computer-graphics-studies/openGL/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/junior/Desktop/computer-graphics/openGL-tutorial/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

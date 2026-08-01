@@ -1,3 +1,3 @@
-/home/junior/Desktop/computer-graphics-studies/openGL/build/CMakeFiles/my_openGL_project.dir
-/home/junior/Desktop/computer-graphics-studies/openGL/build/CMakeFiles/edit_cache.dir
-/home/junior/Desktop/computer-graphics-studies/openGL/build/CMakeFiles/rebuild_cache.dir
+/home/junior/Desktop/computer-graphics/openGL-tutorial/build/CMakeFiles/my_openGL_project.dir
+/home/junior/Desktop/computer-graphics/openGL-tutorial/build/CMakeFiles/edit_cache.dir
+/home/junior/Desktop/computer-graphics/openGL-tutorial/build/CMakeFiles/rebuild_cache.dir

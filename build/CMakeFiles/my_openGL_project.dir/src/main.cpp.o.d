@@ -1,5 +1,5 @@
 CMakeFiles/my_openGL_project.dir/src/main.cpp.o: \
- /home/junior/Desktop/computer-graphics-studies/openGL/src/main.cpp \
+ /home/junior/Desktop/computer-graphics/openGL-tutorial/src/main.cpp \
  /usr/include/stdc-predef.h /usr/include/c++/13/iostream \
  /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
@@ -150,8 +150,8 @@ CMakeFiles/my_openGL_project.dir/src/main.cpp.o: \
  /usr/include/c++/13/bits/basic_ios.tcc \
  /usr/include/c++/13/bits/ostream.tcc /usr/include/c++/13/istream \
  /usr/include/c++/13/bits/istream.tcc \
- /home/junior/Desktop/computer-graphics-studies/openGL/include/glad/glad.h \
- /home/junior/Desktop/computer-graphics-studies/openGL/include/KHR/khrplatform.h \
+ /home/junior/Desktop/computer-graphics/openGL-tutorial/include/glad/glad.h \
+ /home/junior/Desktop/computer-graphics/openGL-tutorial/include/KHR/khrplatform.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \

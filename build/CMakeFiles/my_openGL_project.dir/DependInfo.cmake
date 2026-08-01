@@ -8,8 +8,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/junior/Desktop/computer-graphics-studies/openGL/src/glad.c" "CMakeFiles/my_openGL_project.dir/src/glad.c.o" "gcc" "CMakeFiles/my_openGL_project.dir/src/glad.c.o.d"
-  "/home/junior/Desktop/computer-graphics-studies/openGL/src/main.cpp" "CMakeFiles/my_openGL_project.dir/src/main.cpp.o" "gcc" "CMakeFiles/my_openGL_project.dir/src/main.cpp.o.d"
+  "/home/junior/Desktop/computer-graphics/openGL-tutorial/src/glad.c" "CMakeFiles/my_openGL_project.dir/src/glad.c.o" "gcc" "CMakeFiles/my_openGL_project.dir/src/glad.c.o.d"
+  "/home/junior/Desktop/computer-graphics/openGL-tutorial/src/main.cpp" "CMakeFiles/my_openGL_project.dir/src/main.cpp.o" "gcc" "CMakeFiles/my_openGL_project.dir/src/main.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

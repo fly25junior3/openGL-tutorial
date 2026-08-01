@@ -1,1 +1,1 @@
-/usr/bin/c++ -g CMakeFiles/my_openGL_project.dir/src/main.cpp.o CMakeFiles/my_openGL_project.dir/src/glad.c.o -o my_openGL_project  -lglfw 
+/usr/bin/g++ -g CMakeFiles/my_openGL_project.dir/src/main.cpp.o CMakeFiles/my_openGL_project.dir/src/glad.c.o -o my_openGL_project  -lglfw 
