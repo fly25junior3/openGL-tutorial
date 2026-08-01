@@ -33,10 +33,15 @@ int main() {
     //every thing is initalize on that part so you can can any glad function.
     glfwSetFramebufferSizeCallback(window, framebuffer_size_callback);
     float vertices[] = {
-        -0.5f, -0.5f, 0.0f,
-        0.5f, -0.5f, 0.0f,
-        0.0f, 0.5f, 0.0f
+        0.3f, 0.3f, 0.0f,
+        0.3f, -0.3f, 0.0f,
+        -0.3f, -0.3f, 0.0f,
+        -0.3f, 0.3f, 0.0f
     };
+    unsigned int indices[] = {  // note that we start from 0!
+        0, 1, 3,   // first triangle
+        1, 2, 3    // second triangle
+    };  
     //puting the coordinates on the gpu memory
     //configurating the vbo
     unsigned int VBO;
@@ -50,9 +55,14 @@ int main() {
     glBindBuffer(GL_ARRAY_BUFFER, VAO);
     glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 3* sizeof(float), (void*)0);
     glEnableVertexAttribArray(0);
+    //now creating the EBO to render the 2 triangles
+    unsigned int EBO;
+    glGenBuffers(1, &EBO);
+    glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, EBO);
+    glBufferData(GL_ELEMENT_ARRAY_BUFFER, sizeof(indices), indices, GL_STATIC_DRAW);
     
     //redering the triangle
-        //seting the vertex shader that contain the vertex
+    //seting the vertex shader that contain the vertex
     unsigned int vertexShader;
     vertexShader = glCreateShader(GL_VERTEX_SHADER);
     glShaderSource(vertexShader, 1, &vertexShaderSource, NULL);
@@ -81,7 +91,7 @@ int main() {
         glClear(GL_COLOR_BUFFER_BIT);
         glUseProgram(shaderProgram);
         glBindVertexArray(VAO);
-        glDrawArrays(GL_TRIANGLES, 0, 3);
+        glDrawElements(GL_TRIANGLES, 6, GL_UNSIGNED_INT, 0);
         //check and call events and swap the buffers
         glfwSwapBuffers(window);
         glfwPollEvents();
